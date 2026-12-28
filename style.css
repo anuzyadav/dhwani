@@ -1,0 +1,28 @@
+/* Developed by Anuz Yadav, https://www.instagram.com/anuzz_yadu */
+@font-face{font-family:Tiro;src:url(fonts/tiro-devanagari-hindi-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Tiro;src:url(fonts/tiro-devanagari-hindi-devanagari-400-normal.woff2) format("woff2");unicode-range:U+0900-097F,U+200C-200D;font-display:swap}
+:root{--night:#1c0f29;--plum:#2c1a3d;--bronze:#d79b45;--sand:#ffe7b3;--soft:#b9a6c9;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto auto;background:var(--night);color:var(--sand);font:17px/1.5 Tiro,Georgia,serif;overflow:hidden}
+header{display:flex;flex-wrap:wrap;gap:0 28px;align-items:baseline;justify-content:space-between;padding:18px 28px 6px}
+h1{font-size:34px;font-weight:400;line-height:1.2}
+h1 span{color:var(--bronze);margin-left:6px}
+#hint,footer p{color:var(--soft)}
+main{min-height:0;display:grid;place-items:center;touch-action:none}
+canvas{display:block;cursor:pointer;touch-action:none}
+#bowls{display:flex;justify-content:center;align-items:flex-end;gap:clamp(6px,1.6vw,22px);padding:6px 12px 2px}
+#bowls button{display:grid;justify-items:center;gap:2px;padding:6px 4px;border:0;background:none;color:var(--soft);font:inherit;cursor:pointer;border-radius:8px}
+#bowls svg{display:block;overflow:visible}
+#bowls path{fill:#8b5a22;stroke:none}
+#bowls ellipse{fill:#3a2110;stroke:var(--bronze);stroke-width:2.5}
+#bowls button:hover path{fill:#a56d2b}
+#bowls .on{color:var(--sand)}
+#bowls .on path{fill:var(--bronze)}
+#bowls .on ellipse{stroke:var(--sand)}
+footer{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:8px 28px 18px}
+#auto{border:1px solid var(--bronze);background:none;color:var(--sand);font:inherit;padding:8px 18px;border-radius:4px;cursor:pointer}
+#auto[aria-pressed=true]{background:var(--bronze);color:var(--night)}
+a{color:var(--sand)}
+:focus-visible{outline:2px solid var(--sand);outline-offset:3px}
+@media(max-width:600px){header{padding:14px 18px 0}h1{font-size:28px}body{font-size:16px}footer{padding:8px 18px 14px}#bowls button{flex:1 1 0;min-width:0}#bowls svg{max-width:100%;height:auto}}

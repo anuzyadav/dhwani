@@ -1,0 +1,9 @@
+{
+  "name": "dhwani",
+  "version": "1.0.0",
+  "description": "Singing bowls that draw in sand",
+  "author": "Anuz Yadav (https://www.instagram.com/anuzz_yadu)",
+  "license": "MIT",
+  "type": "module",
+  "scripts": { "test": "node --test test.mjs", "start": "python3 -m http.server 8000" }
+}
